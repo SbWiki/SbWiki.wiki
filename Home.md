@@ -1,3 +1,6 @@
-Welcome to the SbWiki wiki!
+# SbWiki
+Welcome to the SbWiki engine project!
 
-Hello, world! to Rust world!
+## Documents
+  * [Architecture](SbWiki-architecture)
+  * [Milestone](SbWiki-milestone)
