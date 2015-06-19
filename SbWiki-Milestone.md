@@ -1,8 +1,13 @@
 # Milestone
 ## Milestone #1
   * Partially working server.
-    * Provide template engine with dummy texts.
-    * Design team can work after this milestone.
+    * Working core part. - DONE!
+    * Template engine wrapper. - Currently working.
+    * Provide template engine with dummy texts. - Not yet assigned.
+
+### Note
+Design team can work after this milestone.
+Rendering engine API is not needed yet. We need just embeddedable HTML file.
 
 ## Milestone #2
   * WikiMd rendering engine API
